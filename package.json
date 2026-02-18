@@ -1,0 +1,39 @@
+
+{
+  "name": "innovista-fabriconix-pro",
+  "version": "1.0.0",
+  "description": "InnoVista Fabriconix Professional Estimator - Desktop Edition",
+  "main": "electron-main.js",
+  "author": "INNOVISTA METAL FABRICONIX (PVT) LTD.",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder build --win --portable"
+  },
+  "build": {
+    "appId": "com.innovista.fabriconix",
+    "productName": "InnoVista Fabriconix Pro",
+    "win": {
+      "target": "portable",
+      "icon": "icon.ico",
+      "publisherName": "INNOVISTA METAL FABRICONIX"
+    },
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "**/*",
+      "!dist/*"
+    ]
+  },
+  "dependencies": {
+    "electron": "^30.0.0",
+    "lucide-react": "^0.564.0",
+    "recharts": "^3.7.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "@google/genai": "^1.41.0"
+  },
+  "devDependencies": {
+    "electron-builder": "^24.13.3"
+  }
+}
